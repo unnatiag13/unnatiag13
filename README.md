@@ -29,7 +29,7 @@ class UnnatiAgarwal:
     education = "B.Tech CSE (AI & ML) @ GLA University, 2028"
     cgpa      = 8.75
     focus     = ["RAG", "LLM apps", "FastAPI backends", "Vector search"]
-    certified = ["Azure AZ-900", "Azure AI-900", "Oracle OCI AI Foundations"]
+    certified = ["Azure AZ-900", "Azure AI-900", "Azure DP-900", "Oracle OCI AI Foundations"]
 
     def currently_building(self):
         return "DocuMind: chat with your PDFs, privately and fast 📄💬"
@@ -41,7 +41,7 @@ class UnnatiAgarwal:
 
 <div align="center">
 
-| 🎯 **99.8%** | 🧠 **384-dim** | ☁️ **90+** | 🐍 **15+** | 📜 **3** |
+| 🎯 **99.8%** | 🧠 **384-dim** | ☁️ **90+** | 🐍 **15+** | 📜 **4** |
 |:---:|:---:|:---:|:---:|:---:|
 | accuracy on my breast cancer ML classifier | embeddings powering semantic search in DocuMind | hands-on Google Cloud labs completed | Python mini-projects built | cloud & AI certifications |
 
@@ -172,6 +172,7 @@ class UnnatiAgarwal:
 
 ![AZ-900](https://img.shields.io/badge/Microsoft-Azure%20Fundamentals%20(AZ--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AI-900](https://img.shields.io/badge/Microsoft-Azure%20AI%20Fundamentals%20(AI--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![DP-900](https://img.shields.io/badge/Microsoft-Azure%20Data%20Fundamentals%20(DP--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![OCI](https://img.shields.io/badge/Oracle%20Cloud-AI%20Foundations%20Associate%202025-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 ☁️ **Google Cloud Study Jams:** 90+ hands-on labs across cloud deployment, data pipelines and GCP ML services
